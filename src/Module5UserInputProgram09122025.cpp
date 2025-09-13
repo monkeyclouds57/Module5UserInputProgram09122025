@@ -10,11 +10,12 @@
 using namespace std;
 
 int main () {
-	int usersName;
+	string usersName;
 	cout<< "Tell me your name: " << endl;
 	cin >> usersName;
 
 	cout << "I would like to know how your day was today " << usersName << endl;
+
 
 }
 
