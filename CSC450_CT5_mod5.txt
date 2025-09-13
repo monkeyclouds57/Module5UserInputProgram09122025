@@ -2,4 +2,4 @@ Please be sure to append your data to this text file.
 
 If these first three lines are deleted, then your program is not functioning as expected.
 
-
+It was a really long and hard day. Started something new and I didnt get what i was supposed to done and this c++ code is kinda getting on my nerves but alas, i push on. Havnt eaten all day :(( booooooooIt was a really long and hard day. Started something new and I didnt get what i was supposed to done and this c++ code is kinda getting on my nerves but alas, i push on. Havnt eaten all day :(( boooooooo
